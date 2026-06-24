@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loreen Soi - Information Science Professional & Web Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i>
+                <span>Loreen Soi</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#passions" class="nav-link">Passions</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="theme-toggle" id="themeToggle" title="Toggle Dark/Light Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="typing-container">
+                <h1>Welcome to My World</h1>
+                <p class="typing-text">I'm <span id="typing"></span></p>
+            </div>
+            <p class="hero-subtitle">Information Science Professional | Data Analyst | Web Developer | Technology Enthusiast</p>
+            <div class="hero-profile">
+                <div class="profile-image-placeholder">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+            <button class="cta-button" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">
+                Explore My Journey
+                <i class="fas fa-arrow-down"></i>
+            </button>
+        </div>
+        <div class="hero-background">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I am an accomplished <strong>Information Science Professional</strong> with a passion for leveraging technology to solve real-world problems. With my degree completed, I have transitioned into creating meaningful digital solutions that make a positive impact in the world.
+                    </p>
+                    <p>
+                        My areas of expertise and interest include:
+                    </p>
+                    <ul class="about-list">
+                        <li><i class="fas fa-code"></i> Web Development</li>
+                        <li><i class="fas fa-chart-bar"></i> Data Analysis</li>
+                        <li><i class="fas fa-database"></i> Information Management</li>
+                        <li><i class="fas fa-rocket"></i> Emerging Technologies</li>
+                    </ul>
+                    <p>
+                        I am committed to continuous learning and staying at the forefront of technological advancements. My goal is to build scalable, user-centric solutions that contribute to a better digital future and promote sustainable development.
+                    </p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h3>Education</h3>
+                        <p>Information Science Professional</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Specialization</h3>
+                        <p>Web Development</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-location-dot"></i></div>
+                        <h3>Location</h3>
+                        <p>Kenya, Africa</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <!-- Project Card 1: Herbal Wellness Website -->
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Herbal Wellness Website</h3>
+                    <p class="project-subtitle">E-Commerce Platform</p>
+                    <p class="project-description">
+                        A modern e-commerce website designed for marketing and selling herbal and medicinal wellness products with an intuitive user experience.
+                    </p>
+                    <div class="project-features">
+                        <span class="feature-tag"><i class="fas fa-shopping-cart"></i> Product Display</span>
+                        <span class="feature-tag"><i class="fas fa-mobile-screen"></i> Responsive Design</span>
+                        <span class="feature-tag"><i class="fas fa-home"></i> User-Friendly Navigation</span>
+                        <span class="feature-tag"><i class="fas fa-image"></i> Product Presentation</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">HTML5</span>
+                        <span class="tech-badge">CSS3</span>
+                        <span class="tech-badge">JavaScript</span>
+                        <span class="tech-badge">PHP</span>
+                        <span class="tech-badge">MySQL</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 2: Data Automation System -->
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Data Automation System</h3>
+                    <p class="project-subtitle">Process Automation</p>
+                    <p class="project-description">
+                        A system designed to automate data processing and management tasks, streamlining workflows and improving organizational efficiency.
+                    </p>
+                    <div class="project-features">
+                        <span class="feature-tag"><i class="fas fa-arrows-spin"></i> Automated Workflows</span>
+                        <span class="feature-tag"><i class="fas fa-folder-open"></i> Data Organization</span>
+                        <span class="feature-tag"><i class="fas fa-bolt"></i> Efficiency Improvements</span>
+                        <span class="feature-tag"><i class="fas fa-chart-pie"></i> Reporting Capabilities</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">MySQL</span>
+                        <span class="tech-badge">Data Processing</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 3: Web-Based ICT Solutions for Remote Learning -->
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>Web-Based ICT Solutions for Remote Learning</h3>
+                    <p class="project-subtitle">Munyu Girls High School</p>
+                    <p class="project-description">
+                        A comprehensive e-learning platform designed to facilitate seamless remote education with advanced tracking and communication features.
+                    </p>
+                    <div class="project-features">
+                        <span class="feature-tag"><i class="fas fa-user-students"></i> Student Dashboards</span>
+                        <span class="feature-tag"><i class="fas fa-chalkboard-user"></i> Teacher Dashboards</span>
+                        <span class="feature-tag"><i class="fas fa-quiz"></i> Quizzes & Assignments</span>
+                        <span class="feature-tag"><i class="fas fa-book"></i> Learning Resources</span>
+                        <span class="feature-tag"><i class="fas fa-pen-to-square"></i> Grading System</span>
+                        <span class="feature-tag"><i class="fas fa-chart-line"></i> Performance Tracking</span>
+                        <span class="feature-tag"><i class="fas fa-comments"></i> Communication Tools</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">HTML5</span>
+                        <span class="tech-badge">CSS3</span>
+                        <span class="tech-badge">JavaScript</span>
+                        <span class="tech-badge">PHP</span>
+                        <span class="tech-badge">MySQL</span>
+                    </div>
+                </div>
+
+                <!-- Project Card 4: Personal Portfolio and Web Development Projects -->
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-portfolio"></i>
+                    </div>
+                    <h3>Personal Portfolio and Web Development Projects</h3>
+                    <p class="project-subtitle">Modern Web Applications</p>
+                    <p class="project-description">
+                        A collection of websites and web applications demonstrating modern web technologies, responsive design, and innovative problem-solving.
+                    </p>
+                    <div class="project-features">
+                        <span class="feature-tag"><i class="fas fa-mobile-screen"></i> Responsive Design</span>
+                        <span class="feature-tag"><i class="fas fa-database"></i> Database Integration</span>
+                        <span class="feature-tag"><i class="fas fa-paint-brush"></i> UI/UX Development</span>
+                        <span class="feature-tag"><i class="fas fa-lightbulb"></i> Problem Solving</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">HTML5</span>
+                        <span class="tech-badge">CSS3</span>
+                        <span class="tech-badge">JavaScript</span>
+                        <span class="tech-badge">PHP</span>
+                        <span class="tech-badge">MySQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <!-- Technical Skills -->
+                <div class="skills-category">
+                    <h3><i class="fas fa-code"></i> Technical Skills</h3>
+                    <div class="skill-bars">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">HTML5</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">CSS3</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">PHP</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">MySQL</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Data & Analysis Skills -->
+                <div class="skills-category">
+                    <h3><i class="fas fa-chart-line"></i> Data & Analysis</h3>
+                    <div class="skill-bars">
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Data Analysis</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Database Management</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Information Management</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Problem Solving</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Passions Section -->
+    <section id="passions" class="passions">
+        <div class="container">
+            <h2 class="section-title">My Passions</h2>
+            <div class="passions-content">
+                <div class="passion-card">
+                    <div class="passion-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Environmental Conservation</h3>
+                    <p>
+                        I am deeply committed to environmental conservation and sustainability. I strive to plant as many trees as possible and actively contribute to creating a greener future for our planet. Every action, no matter how small, can make a significant impact on our world.
+                    </p>
+                </div>
+                <div class="passion-card">
+                    <div class="passion-icon">
+                        <i class="fas fa-earth-africa"></i>
+                    </div>
+                    <h3>Climate Action</h3>
+                    <p>
+                        Climate change is one of the most pressing challenges of our time. I am passionate about promoting sustainable development and advocating for climate-conscious practices in technology and everyday life. Together, we can build a more sustainable future.
+                    </p>
+                </div>
+                <div class="passion-card">
+                    <div class="passion-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Sustainable Development</h3>
+                    <p>
+                        I believe in using technology to drive sustainable development. My vision is to create digital solutions that not only solve problems but also minimize environmental impact and promote responsible innovation for a better world.
+                    </p>
+                </div>
+            </div>
+            <!-- Animated Trees -->
+            <div class="tree-animation">
+                <div class="tree tree-1"></div>
+                <div class="tree tree-2"></div>
+                <div class="tree tree-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Chinese Section -->
+    <section class="chinese-learning">
+        <div class="container">
+            <h2 class="section-title">Learning Chinese</h2>
+            <p class="section-subtitle">Embracing a New Language Challenge</p>
+            <p class="learning-intro">
+                As a personal challenge and to broaden my horizons, I am currently learning Mandarin Chinese. This journey has been both challenging and rewarding, allowing me to connect with a rich culture and expand my communication skills.
+            </p>
+            <div class="language-cards">
+                <div class="language-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="character">你好</div>
+                            <div class="pinyin">Nǐ hǎo</div>
+                        </div>
+                        <div class="card-back">
+                            <div class="english">Hello</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="language-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="character">谢谢</div>
+                            <div class="pinyin">Xièxiè</div>
+                        </div>
+                        <div class="card-back">
+                            <div class="english">Thank you</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="language-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="character">再见</div>
+                            <div class="pinyin">Zàijiàn</div>
+                        </div>
+                        <div class="card-back">
+                            <div class="english">Goodbye</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="language-card">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="character">我叫Loreen</div>
+                            <div class="pinyin">Wǒ jiào Loreen</div>
+                        </div>
+                        <div class="card-back">
+                            <div class="english">My name is Loreen</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="learning-note">
+                💡 Tip: Click on any card to reveal the English translation!
+            </p>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements</h2>
+            <div class="achievements-content">
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="achievement-details">
+                        <h3>AI-Powered Data Analysis Virtual Internship</h3>
+                        <p class="achievement-org">Rochester Institute of Technology (RIT) & Excelerate</p>
+                        <ul class="achievement-skills">
+                            <li><i class="fas fa-check"></i> Data Cleaning & Validation</li>
+                            <li><i class="fas fa-check"></i> Exploratory Data Analysis (EDA)</li>
+                            <li><i class="fas fa-check"></i> Feature Engineering</li>
+                            <li><i class="fas fa-check"></i> Churn Analysis</li>
+                            <li><i class="fas fa-check"></i> Recommendation System Development</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="achievement-details">
+                        <h3>Environmental and Climate Youth Initiatives</h3>
+                        <p class="achievement-org">Leadership Programs & Community Engagement</p>
+                        <ul class="achievement-skills">
+                            <li><i class="fas fa-check"></i> Environmental Conservation Advocacy</li>
+                            <li><i class="fas fa-check"></i> Climate Action Leadership</li>
+                            <li><i class="fas fa-check"></i> Sustainable Development Programs</li>
+                            <li><i class="fas fa-check"></i> Community Engagement</li>
+                            <li><i class="fas fa-check"></i> Youth Mentorship</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="achievement-details">
+                        <h3>Web-Based Systems & Database Applications Development</h3>
+                        <p class="achievement-org">Multiple Portfolio Projects</p>
+                        <ul class="achievement-skills">
+                            <li><i class="fas fa-check"></i> HTML, CSS, JavaScript Development</li>
+                            <li><i class="fas fa-check"></i> PHP Backend Development</li>
+                            <li><i class="fas fa-check"></i> MySQL Database Design & Implementation</li>
+                            <li><i class="fas fa-check"></i> Full-Stack Web Application Deployment</li>
+                            <li><i class="fas fa-check"></i> Responsive Web Design</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="achievement-item">
+                    <div class="achievement-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="achievement-details">
+                        <h3>Digital Solutions & Transformation Projects</h3>
+                        <p class="achievement-org">Education & Information Management Focus</p>
+                        <ul class="achievement-skills">
+                            <li><i class="fas fa-check"></i> Education Technology Solutions</li>
+                            <li><i class="fas fa-check"></i> Information Management Systems</li>
+                            <li><i class="fas fa-check"></i> Digital Transformation Implementation</li>
+                            <li><i class="fas fa-check"></i> User-Centric Problem Solving</li>
+                            <li><i class="fas fa-check"></i> Practical Solution Development</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Goals Section -->
+    <section class="future-goals">
+        <div class="container">
+            <h2 class="section-title">Future Goals</h2>
+            <div class="goals-grid">
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Skilled Developer</h3>
+                    <p>Become an expert software and web developer with mastery in modern frameworks and technologies.</p>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Impactful Solutions</h3>
+                    <p>Build technology solutions that solve real-world problems and create meaningful impact.</p>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education Pioneer</h3>
+                    <p>Contribute to education through innovative digital learning platforms and accessible resources.</p>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Sustainability Champion</h3>
+                    <p>Promote environmental sustainability and create tech solutions that are eco-conscious.</p>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>Language Fluency</h3>
+                    <p>Achieve fluency in Mandarin Chinese and expand my global communication abilities.</p>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Continuous Growth</h3>
+                    <p>Stay updated with emerging technologies and continuously enhance my technical expertise.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <!-- Contact Info Cards -->
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:loreensoi973@gmail.com">loreensoi973@gmail.com</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+254708153377">+254 708 153 377</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p><a href="https://linkedin.com/in/loreen" target="_blank">linkedin.com/in/soi-loreen</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p><a href="https://github.com/loreen33" target="_blank">github.com/loreen33</a></p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3>Send Me a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                            <span class="error" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                            <span class="error" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Your Phone (Optional)">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject" required>
+                            <span class="error" id="subjectError"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                            <span class="error" id="messageError"></span>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Loreen Soi</h4>
+                    <p>Information Science Professional, Data Analyst & Web Developer from Kenya</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Me</h4>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/loreen" target="_blank" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/loreen33" target="_blank" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://twitter.com/loreen" target="_blank" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com/loreen" target="_blank" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Loreen Soi. All rights reserved. | Designed with <i class="fas fa-heart"></i> and passion for sustainability.</p>
+            </div>
+        </div>
+    </footer>
+
+     <!-- EmailJS Library -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/index.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
